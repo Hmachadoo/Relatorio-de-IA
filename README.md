@@ -12,7 +12,6 @@ O sistema realiza o planejamento, pesquisa e escrita do conteúdo de forma autô
 - Agente pesquisador — coleta e analisa informações relevantes para cada subtópico.
 - Agente escritor — gera o relatório final de forma coesa e estruturada.
 - Exportação de relatórios — opção de salvar em Word (.docx), PDF (.pdf) ou ambos.
-- Modo somente leitura (PDF) — gera relatórios protegidos contra edição.
 - Gerenciamento de estado — implementado com graph/state.py, mantém o contexto entre as etapas.
 
 ## Tecnologias utilizadas
@@ -43,27 +42,33 @@ Relatorio-de-IA/
 
 ## Como rodar o projeto
 
-1. Clonar o repositório
-git clone https://github.com/Hmachadoo/Relatorio-de-IA.git
-cd Relatorio-de-IA
+1. Clonar o repositório:
+   ```bash
+   git clone https://github.com/Hmachadoo/Relatorio-de-IA.git
+   cd TUTOR-IA 
+   ```
 
-2. Criar e ativar o ambiente virtual
-python -m venv venv
-source venv/bin/activate   # Linux / Mac
-venv\Scripts\activate      # Windows
+2. Criar e ativar ambiente virtual:
+   ```bash
+   python -m venv venv
+   source venv/bin/activate   # Linux/Mac
+   venv\Scripts\activate      # Windows
+   ```
 
-3. Instalar dependências
-pip install -r requirements.txt
+3. Instalar dependências:
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-4. Configurar variáveis de ambiente
+4. Configurar variáveis de ambiente:
+   - Copiar `.env.example` para `.env` e preencher com suas chaves de API (LangChain, Tavily, etc.).
 
-Copie o arquivo .env.example e renomeie para .env, preenchendo com suas credenciais (ex: chave da API Grok).
+5. Executar o projeto:
+   ```bash
+   python main.py
+   ```
 
-cp .env.example .env
-
-5. Executar o projeto
-python main.py
-
+---
 
 Durante a execução, o sistema solicitará o tema do relatório e perguntará o formato de saída desejado:
 
